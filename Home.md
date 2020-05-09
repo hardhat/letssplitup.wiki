@@ -3,7 +3,7 @@
 ## Tasks
 ###  art -Rahul
 *  4 characters 
-*  (walkcycle, jump animation, idle, 1 spritesheet per char)
+*  (walkcycle, jump animation, idle, sneeze animation, 1 spritesheet per char)
 
 *  Sprites for gates
 1. -Not/And/Or/Xor/Nor/Nand
@@ -33,4 +33,29 @@
 ## code
 * getting character move working - Joseph
 
-## 
+## Items we need
+* doors closed
+* doors open
+* doors opening?
+* switches off
+* switches on
+* lights on
+* lights off
+* short walls?
+* areas on walls possible to explode?
+* exploded walls
+
+## Puzzles
+1. Change character
+1. Walk
+1. Run
+1. Crouch
+1. open door
+1. open door for other character
+1. And
+1. Or
+1. Not
+1. Nor
+1. Nand
+1. Xor
+
