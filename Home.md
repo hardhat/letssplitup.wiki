@@ -24,6 +24,8 @@ Welcome to the letssplitup wiki!
 ## puzzles
    *  switches
    *  pressure plates 
-## maps
+## maps  -Jeff
+* based on Rahul's tile
+* 256 x 128 tile's 
 ## code
 ## 
