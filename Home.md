@@ -4,6 +4,7 @@
 ###  art -Rahul
 *  4 characters 
 *  (walkcycle, jump animation, idle, sneeze animation, 1 spritesheet per char)
+*  hint button
 
 *  Sprites for gates
 1. -Not/And/Or/Xor/Nor/Nand
