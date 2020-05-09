@@ -5,6 +5,7 @@
 *  4 characters 
 *  (walkcycle, jump animation, idle, sneeze animation, 1 spritesheet per char)
 *  hint button
+*  characters icons for inclusion behind hint buttons?
 
 *  Sprites for gates
 1. -Not/And/Or/Xor/Nor/Nand
