@@ -47,7 +47,7 @@
 * areas on walls possible to explode?
 * exploded walls
 * hint button?
-* information for [read-me file]. Read me file should include credits.
+* information for [read-me file](https://github.com/hardhat/letssplitup/wiki/The-beginning-of-the-Read-me). Read me file should include credits.
 
 
 ## Puzzles
