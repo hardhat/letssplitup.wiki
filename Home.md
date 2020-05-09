@@ -22,6 +22,8 @@ Welcome to the letssplitup wiki!
 
 ## get everyone compiling - Dale
 ## puzzles
+   *  switches
+   *  pressure plates 
 ## maps
 ## code
 ## 
