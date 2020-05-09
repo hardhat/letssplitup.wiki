@@ -58,9 +58,10 @@
 1. open door
 1. open door for other character
 1. And
-1. Or
 1. Not
+1. Or
 1. Nor
-1. Nand
 1. Xor
+1. Nand
+
 
