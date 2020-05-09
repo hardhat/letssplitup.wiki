@@ -1,8 +1,8 @@
-Welcome to the letssplitup wiki!
+# Welcome to the letssplitup wiki!
 
-# Tasks
-   ##  art -Rahul
-        *  4 characters 
+## Tasks
+###  art -Rahul
+*  4 characters 
 *  (walkcycle, jump animation, idle, 1 spritesheet per char)
 
 *  Sprites for gates
@@ -20,12 +20,17 @@ Welcome to the letssplitup wiki!
 * need to get a floater musician
 * interaction sounds (drops, explosions, ??)
 
-## get everyone compiling - Dale
+## DONE --get everyone compiling - Dale
 ## puzzles
    *  switches
-   *  pressure plates 
+   *  pressure plates
+   *  lights
+
 ## maps  -Jeff
 * based on Rahul's tile
-* 256 x 128 tile's 
+* 256 x 128 tiles 
+* test map of ??
 ## code
+* getting character move working - Joseph
+
 ## 
