@@ -15,14 +15,12 @@
 * Title screens
 * Swipe screens
 * Intro screens
-##### tile sheet is done. 
 
 ## sound
 * industrial upbeat dexter's lab theme
 * need to get a floater musician
 * interaction sounds (drops, explosions, ??)
 
-##### DONE --get everyone compiling - Dale
 ## puzzles
    *  switches
    *  pressure plates
