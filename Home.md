@@ -45,6 +45,9 @@
 * short walls?
 * areas on walls possible to explode?
 * exploded walls
+* hint button?
+* information for read-me file. Read me file should include credits.
+
 
 ## Puzzles
 1. Change character
