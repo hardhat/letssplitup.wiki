@@ -15,7 +15,7 @@
 * Title screens
 * Swipe screens
 * Intro screens
-* tile sheet is done. 
+##### tile sheet is done. 
 
 ## sound
 * industrial upbeat dexter's lab theme
