@@ -3,7 +3,9 @@
 ## Tasks
 ###  art -Rahul
 *  4 characters (elf, cat, fox girl, human [boy and girl if we have time])
-#####Front views done!
+
+####Front views done!
+
 *  (walkcycle, jump animation, idle, sneeze animation, 1 spritesheet per char)
 *  hint button
 *  characters icons for inclusion behind hint buttons?
