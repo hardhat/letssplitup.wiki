@@ -1,13 +1,15 @@
-##Tiles needed:
+## Tiles needed:
 
-#For Map
+# For Map
 * switch with on and off mode, with numbers 1-9 in a square
 * 2x2 gate with open and close mode, with numbers 1-9 in a circle
 * 2x2 sliding door with open and close mode, with numbers 1-9 in a circle
 
 Add to mapcircuit.png and make all tiles 128x128
 
-#For circuit building
+# For circuit building
+
+Please make bold ones first.
 
 - **1-9 in a square source with no wire visible**
 - 1-9 in a circle output with no wire visible
