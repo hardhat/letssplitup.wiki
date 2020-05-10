@@ -16,6 +16,8 @@
 1. "CARTOON-BING-LOW.wav" by kantouth of Freesound.org called bing-low.wav
 1. "Error Signal 2" by Breviceps of Freesound.org called big-fail.wav
 1. "error sound" by KorGround of Freesound.org called error-sound.wav
+1. "ceramic scratch" by Mafon2 of Freesound.org called up-pressure-plate.wav and down-pressure-plate.wav
+1. "Electro win sound" by Mativve of Freesound.org called win-sound.wav
 # Install instructions
 # How to Play
 # Link to Team Sushi .org
