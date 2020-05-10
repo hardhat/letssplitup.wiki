@@ -33,7 +33,7 @@
 ## code
 * getting character move working - Joseph
 
-## Items we need
+## Items we need (art, sound, code)
 * doors closed
 * doors open
 * doors opening?
